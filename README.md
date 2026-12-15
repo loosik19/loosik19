@@ -1,44 +1,61 @@
-# 👋 Salut !
+# 👋 Bienvenue sur mon GitHub !
 
-## Moi c'est Kuruparan PATHMARANJAN, étudiant en BUT Informatique à l'Université Sorbonne Paris - IUT de Villetaneuse.
+## Moi, c'est Kuruparan PATHMARANJAN
 
-💻 **Passionné d'informatique, de programmation et de nouvelles technologies.**
+🎓 Étudiant en **BUT Informatique** à l'**Université Sorbonne Paris Nord – IUT de Villetaneuse**.
 
-Bienvenue sur mon profil GitHub ! 🚀
-
-J'aime découvrir de nouvelles technologies, apprendre à programmer et créer des projets pour développer mes compétences.
-
-## 🧑‍💻 À propos de moi
-
-- 🔭 Je travaille actuellement sur des projets personnels.
-- 🌱 J'apprends continuellement de nouvelles choses en informatique.
-- 🎯 Mon objectif est de progresser et de devenir un meilleur développeur.
-- 🤝 Je suis ouvert aux collaborations et aux nouveaux projets.
-- 💬 N'hésite pas à me contacter pour discuter informatique et programmation.
-- ⚡ Anecdote : j'aime explorer et comprendre comment fonctionne la technologie !
-
-## 🛠️ Technologies et outils
-
-Voici les technologies que j'utilise ou que je souhaite apprendre :
-
-- 💻 **Langages :** Python, JavaScript, HTML, CSS
-- ⚙️ **Outils :** Git, GitHub, Visual Studio Code
-- 🌐 **Domaines :** Développement web, programmation et informatique.
-
-## 📂 Mes projets
-
-Tu retrouveras ici mes différents projets, expérimentations et réalisations.
-
-N'hésite pas à explorer mes dépôts !
-
-## 📊 Mes statistiques GitHub
-
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=loosik19&show_icons=true&theme=tokyonight&locale=fr)
-
-## 📫 Me retrouver
-
-- 🐙 **GitHub :** [@loosik19](https://github.com/loosik19)
+Je m'intéresse au développement informatique, à la programmation et aux nouvelles technologies. Ce GitHub me permet de partager mes projets universitaires, mes réalisations personnelles et les différentes technologies que j'utilise.
 
 ---
 
-⭐ Merci d'avoir visité mon profil ! N'hésite pas à découvrir mes projets et à laisser une étoile si l'un d'eux te plaît !
+## 👨‍💻 À propos de moi
+
+- 🎓 Étudiant en 2ème année de BUT Informatique.
+- 💻 Intéressé par le développement logiciel, le développement web et la gestion de bases de données.
+- 📚 Je travaille sur différents projets universitaires et personnels pour mettre en pratique mes connaissances.
+- 🔍 Toujours curieux d'apprendre et d'explorer de nouvelles technologies.
+
+---
+
+## 🛠️ Langages de programmation
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,js,php,html,css&theme=dark" />
+</p>
+
+## 📖 En cours d'apprentissage
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,latex&theme=dark" />
+</p>
+
+## 🗄️ Bases de données
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" height="48" />
+</p>
+
+## ⚙️ Outils et environnements
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,grafana,linux&theme=dark" />
+</p>
+
+**Autres technologies :** SQL, XML, CSV.
+
+---
+
+## 📫 Me retrouver
+
+<p align="left">
+  <a href="https://github.com/loosik19">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/loosik19">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://loosik19.github.io/Kuruparan_PATHMARANJAN_portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
