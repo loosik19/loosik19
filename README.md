@@ -17,6 +17,32 @@ Je m'intéresse au développement informatique, à la programmation et aux nouve
 
 ---
 
+## 🚀 Mes projets
+
+### ✅ Projets réalisés
+
+**🎓 Projets académiques – BUT Informatique**
+
+Ensemble de projets et de SAE réalisés dans le cadre de mon BUT Informatique.
+
+[![Voir les projets](https://img.shields.io/badge/Voir_les_projets-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/loosik19/Projets-SAE-BUT)
+
+**🎮 Puissance 4 en C**
+
+Développement d'un jeu Puissance 4 en langage C, dans le cadre d'un projet de programmation.
+
+[![Voir le projet](https://img.shields.io/badge/Voir_le_projet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/loosik19/Projet-Jeux-Puissance-4)
+
+### 🔄 Projet en cours
+
+**💡 SAE Entrepreneuriat**
+
+Projet académique réalisé en équipe. L'objectif est de développer une application autour d'une idée de projet entrepreneurial.
+
+[![Voir le projet](https://img.shields.io/badge/Projet_en_cours-FFA500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/supfoxlevrai/Entreprenariat)
+
+---
+
 ## 🛠️ Langages de programmation
 
 <p align="left">
@@ -52,10 +78,16 @@ Je m'intéresse au développement informatique, à la programmation et aux nouve
   <a href="https://github.com/loosik19">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+
   <a href="https://linkedin.com/in/loosik19">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+
   <a href="https://loosik19.github.io/Kuruparan_PATHMARANJAN_portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a> 
+  </a>
+
+  <a href="https://loosik19.github.io/Kuruparan_PATHMARANJAN_portfolio/CV_Kuruparan_PATHMARANJAN.pdf" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Mon_CV-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Mon CV" />
+  </a>
 </p>
