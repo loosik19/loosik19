@@ -35,7 +35,7 @@ Développement d'un jeu Puissance 4 en langage C, dans le cadre d'un projet de p
 
 ### 🔄 Projet en cours
 
-**💡 SAE Entrepreneuriat**
+**💡 SAE Entrepreneuriat / Vcloud**
 
 Projet académique réalisé en équipe. L'objectif est de développer une application autour d'une idée de projet entrepreneurial.
 
