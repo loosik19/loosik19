@@ -57,5 +57,5 @@ Je m'intéresse au développement informatique, à la programmation et aux nouve
   </a>
   <a href="https://loosik19.github.io/Kuruparan_PATHMARANJAN_portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
+  </a> 
 </p>
